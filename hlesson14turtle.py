@@ -1,0 +1,12 @@
+import turtle
+turtle.Screen().bgcolor("Green")
+turtle.Screen().setup(300,400)
+board=turtle.Turtle()
+board.forward(100)
+board.left(90)
+board.forward(100)
+board.left(90)
+board.forward(100)
+board.left(90)
+board.forward(100)
+board.left(90)
